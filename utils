@@ -1,0 +1,10 @@
+import { Connection, Keypair } from "@solana/web3.js";
+import bs58 from "bs58";
+
+export function getConnection(rpcUrl: string) {
+  return new Connection(rpcUrl, "confirmed");
+}
+
+export function loadWallet(secret: string) {
+  return Keypair.fromSecretKey(bs58.decode(secret));
+}
