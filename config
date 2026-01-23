@@ -1,0 +1,11 @@
+export const MEKTA_CONFIG = {
+  rpcUrl: "https://api.mainnet-beta.solana.com",
+  tokenCA: "YOUR_TOKEN_CA",
+  strategy: {
+    buy: true,
+    burn: true,
+    addLP: true,
+    reward: true,
+  },
+  interval: 60_000, // 1 minute
+};
