@@ -1,0 +1,4 @@
+export async function executeBurn() {
+  console.log("[MEKTA] Executing burn...");
+  // SPL burn instruction logic here
+}
