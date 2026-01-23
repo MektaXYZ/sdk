@@ -1,0 +1,4 @@
+export async function executeBuy() {
+  console.log("[MEKTA] Executing buy strategy...");
+  // Integrate Jupiter / Raydium here
+}
