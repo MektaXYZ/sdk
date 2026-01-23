@@ -1,0 +1,4 @@
+export async function executeAddLP() {
+  console.log("[MEKTA] Adding liquidity...");
+  // Raydium / Orca LP logic here
+}
