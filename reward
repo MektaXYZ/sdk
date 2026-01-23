@@ -1,0 +1,4 @@
+export async function executeReward() {
+  console.log("[MEKTA] Distributing rewards...");
+  // Reward distribution logic here
+}
