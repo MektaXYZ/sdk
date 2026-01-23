@@ -1,0 +1,16 @@
+import { MEKTA_CONFIG } from "./config";
+import { executeBuy } from "./actions/buy";
+import { executeBurn } from "./actions/burn";
+import { executeAddLP } from "./actions/addLP";
+import { executeReward } from "./actions/reward";
+
+export async function runEngine() {
+  console.log("[MEKTA] Engine started");
+
+  if (MEKTA_CONFIG.strategy.buy) await executeBuy();
+  if (MEKTA_CONFIG.strategy.burn) await executeBurn();
+  if (MEKTA_CONFIG.strategy.addLP) await executeAddLP();
+  if (MEKTA_CONFIG.strategy.reward) await executeReward();
+
+  console.log("[MEKTA] Cycle completed");
+}
